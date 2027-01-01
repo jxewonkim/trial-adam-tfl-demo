@@ -9,7 +9,7 @@ The simulation set the hazard ratio (HR) for progression or death to 0.70. The t
 | Progression-free survival, median months | 7.39 | 9.23 | 0.71 (0.56, 0.89) |
 | Overall survival, median months | 14.49 | 20.14 | 0.77 (0.58, 1.03) |
 
-Progression is recorded at the next readable scan. In both arms, the median for progression-free survival (PFS) fell on a scheduled visit, later than the median based on the simulated event times.
+Scans take place every 56 days, and progression is recorded at the next readable scan. In both arms, the median for progression-free survival (PFS) fell on a scheduled visit.
 
 The simulation applied the same HR of 0.70 to death. Overall survival is descriptive. It had fewer events than PFS, and its confidence interval includes 0.70.
 
@@ -29,7 +29,7 @@ To keep the example small, [DM](data/sdtm/DM.csv) holds the randomization date, 
 
 ## How close was the estimate across trials?
 
-In [500 further trials](output/simulation.csv), the estimated log HR bias (0.0047) was smaller than its Monte Carlo standard error (0.0051). We saw no clear evidence of bias. The 95% intervals covered the true HR in 95.8% of trials. This example counts events even after missed visits and does not model treatment switching.
+In [500 further trials](output/simulation.csv), the estimated bias in the log HR for PFS (0.0047) was smaller than its Monte Carlo standard error (0.0051), so there was no clear evidence of bias. The 95% intervals covered the true HR in 95.8% of trials. This example counts events even after missed visits and does not model treatment switching.
 
 ## How to run
 
