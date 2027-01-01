@@ -1,0 +1,111 @@
+"section","arm","statistic","value"
+"DEMOG","Control","n",200
+"DEMOG","Control","age_mean",63.085
+"DEMOG","Control","age_sd",12.6819531095714
+"DEMOG","Control","female",103
+"DEMOG","Control","ecog1",100
+"DEMOG","Control","west",100
+"DISPOSITION","Control","randomized",200
+"DISPOSITION","Control","treated",195
+"DISPOSITION","Control","untreated",5
+"DISPOSITION","Control","death",102
+"DISPOSITION","Control","withdrawal",22
+"DISPOSITION","Control","ongoing",76
+"TEAE","Control","n",195
+"TEAE","Control","any",141
+"TEAE","Control","grade3plus",43
+"TEAE","Control","fatigue",73
+"TEAE","Control","nausea",56
+"TEAE","Control","rash",65
+"TEAE","Control","any_pct",72.3076923076923
+"TEAE","Control","grade3plus_pct",22.051282051282
+"TEAE","Control","fatigue_pct",37.4358974358974
+"TEAE","Control","nausea_pct",28.7179487179487
+"TEAE","Control","rash_pct",33.3333333333333
+"DEMOG","Active","n",200
+"DEMOG","Active","age_mean",62.88
+"DEMOG","Active","age_sd",13.1334702269052
+"DEMOG","Active","female",98
+"DEMOG","Active","ecog1",100
+"DEMOG","Active","west",100
+"DISPOSITION","Active","randomized",200
+"DISPOSITION","Active","treated",186
+"DISPOSITION","Active","untreated",14
+"DISPOSITION","Active","death",84
+"DISPOSITION","Active","withdrawal",17
+"DISPOSITION","Active","ongoing",99
+"TEAE","Active","n",186
+"TEAE","Active","any",131
+"TEAE","Active","grade3plus",34
+"TEAE","Active","fatigue",57
+"TEAE","Active","nausea",66
+"TEAE","Active","rash",64
+"TEAE","Active","any_pct",70.4301075268817
+"TEAE","Active","grade3plus_pct",18.2795698924731
+"TEAE","Active","fatigue_pct",30.6451612903226
+"TEAE","Active","nausea_pct",35.4838709677419
+"TEAE","Active","rash_pct",34.4086021505376
+"PFS","Active vs Control","log_hr",-0.349159562208101
+"PFS","Active vs Control","se",0.119328992049227
+"PFS","Active vs Control","hr",0.705280585163721
+"PFS","Active vs Control","hr_lcl",0.558198810445731
+"PFS","Active vs Control","hr_ucl",0.89111745582489
+"PFS","Active vs Control","logrank_chisq",8.51865567298173
+"PFS","Active vs Control","logrank_p",0.00351524064916797
+"PFS","Active vs Control","ph_p",0.122407506856024
+"PFS","Control","n",200
+"PFS","Control","events",158
+"PFS","Control","censored",42
+"PFS","Control","median",7.39219712525667
+"PFS","Control","median_lcl",5.5523613963039
+"PFS","Control","median_ucl",8.41067761806982
+"PFS","Control","risk_0",200
+"PFS","Control","risk_4",123
+"PFS","Control","risk_8",83
+"PFS","Control","risk_12",45
+"PFS","Control","risk_16",14
+"PFS","Control","risk_20",5
+"PFS","Active","n",200
+"PFS","Active","events",135
+"PFS","Active","censored",65
+"PFS","Active","median",9.23203285420944
+"PFS","Active","median_lcl",7.39219712525667
+"PFS","Active","median_ucl",11.0718685831622
+"PFS","Active","risk_0",200
+"PFS","Active","risk_4",135
+"PFS","Active","risk_8",100
+"PFS","Active","risk_12",65
+"PFS","Active","risk_16",36
+"PFS","Active","risk_20",15
+"OS","Active vs Control","log_hr",-0.258014614378666
+"OS","Active vs Control","se",0.14795301981401
+"OS","Active vs Control","hr",0.772583941190156
+"OS","Active vs Control","hr_lcl",0.578106480696673
+"OS","Active vs Control","hr_ucl",1.03248444035018
+"OS","Active vs Control","logrank_chisq",3.05010114123779
+"OS","Active vs Control","logrank_p",0.0807321151421883
+"OS","Active vs Control","ph_p",0.28000496847469
+"OS","Control","n",200
+"OS","Control","events",102
+"OS","Control","censored",98
+"OS","Control","median",14.4887063655031
+"OS","Control","median_lcl",12.35318275154
+"OS","Control","median_ucl",18.7268993839836
+"OS","Control","risk_0",200
+"OS","Control","risk_4",172
+"OS","Control","risk_8",139
+"OS","Control","risk_12",106
+"OS","Control","risk_16",52
+"OS","Control","risk_20",20
+"OS","Active","n",200
+"OS","Active","events",84
+"OS","Active","censored",116
+"OS","Active","median",20.1396303901437
+"OS","Active","median_lcl",15.8028747433265
+"OS","Active","median_ucl",
+"OS","Active","risk_0",200
+"OS","Active","risk_4",167
+"OS","Active","risk_8",144
+"OS","Active","risk_12",121
+"OS","Active","risk_16",67
+"OS","Active","risk_20",32

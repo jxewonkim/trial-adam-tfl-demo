@@ -1,0 +1,34 @@
+dataset,variable,label,type,derivation
+ADSL,USUBJID,Participant ID,character,DM.USUBJID
+ADSL,RANDDT,Randomization date,date,DM.RANDDTC
+ADSL,TRT01P,Planned treatment,character,DM.ARM
+ADSL,TRT01A,Actual treatment,character,EX.EXTRT for first eligible dose or blank if none
+ADSL,AGE,Age in years,integer,DM.AGE
+ADSL,SEX,Sex,character,DM.SEX
+ADSL,ECOG,Performance status,integer,DM.ECOG
+ADSL,REGION,Region,character,DM.REGION
+ADSL,ITTFL,Intention to treat flag,character,Y for all DM participants
+ADSL,SAFFL,Safety flag,character,Y for any eligible EX dose else N
+ADSL,TRTSDT,First dose date,date,Minimum eligible EX.EXSTDTC or blank
+ADSL,TRTEDT,Last dose date,date,Maximum eligible EX.EXSTDTC or blank
+ADSL,DTHDT,Death date,date,First eligible DS.DSSTDTC with DSDECOD=DEATH or blank
+ADSL,LSTALVDT,Last evidence of life,date,Latest of RANDDT and eligible nondeath DS dates and EX dose dates and RS dates and AE onsets even for participants who die
+ADSL,EOSSTT,Study status at cutoff,character,DEATH if DTHDT present else WITHDRAWAL if eligible DS withdrawal else ONGOING
+ADTTE,USUBJID,Participant ID,character,ADSL.USUBJID
+ADTTE,PARAMCD,Endpoint,character,PFS or OS
+ADTTE,TRT01P,Planned treatment,character,ADSL.TRT01P
+ADTTE,ECOG,Performance status,integer,ADSL.ECOG
+ADTTE,REGION,Region,character,ADSL.REGION
+ADTTE,STARTDT,Time origin,date,ADSL.RANDDT
+ADTTE,ADT,Event or censor date,date,PFS uses first eligible PD or death else last evaluable postbaseline response or RANDDT; OS uses DTHDT else LSTALVDT
+ADTTE,AVAL,Duration in days,integer,ADT minus STARTDT plus 1
+ADTTE,CNSR,Censor indicator,integer,0 if event and 1 if censored
+ADTTE,EVNTDESC,Event or censor reason,character,PFS uses PD or DEATH for events with PD first on ties else LAST EVALUABLE ASSESSMENT or RANDOMIZATION; OS uses DEATH else LAST KNOWN ALIVE
+ADAE,USUBJID,Participant ID,character,AE.USUBJID
+ADAE,AESEQ,Event sequence,integer,AE.AESEQ
+ADAE,TRT01A,Actual treatment,character,ADSL.TRT01A
+ADAE,SAFFL,Safety flag,character,ADSL.SAFFL
+ADAE,ASTDT,Onset date,date,AE.AESTDTC in analysis window
+ADAE,AEDECOD,Event term,character,AE.AEDECOD
+ADAE,AETOXGR,Toxicity grade,integer,AE.AETOXGR
+ADAE,TRTEMFL,Treatment emergent flag,character,Y if SAFFL=Y and TRTSDT <= ASTDT <= TRTEDT + 30 days else N

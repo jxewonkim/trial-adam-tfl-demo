@@ -1,0 +1,2 @@
+"replicates","n_per_trial","latent_hr","mean_log_hr","bias_log_hr","coverage","sd_log_hr","mcse_bias","mcse_coverage","mean_pfs_events","logrank_power"
+500,400,0.7,-0.351966138364883,0.00470880557384912,0.958,0.114378384959441,0.005115156878519,0.00897061870775924,296.172,0.858
